@@ -1,0 +1,234 @@
+{
+  "common": {
+    "learnMore": "Learn More",
+    "viewMore": "View More",
+    "contactUs": "Contact Us",
+    "readMore": "Read More",
+    "exploreSolutions": "Explore Our Solutions",
+    "requestConsultation": "Request a Consultation",
+    "scheduleDemo": "Schedule a Demo",
+    "becomePartner": "Become a Partner",
+    "viewAllServices": "View All Services",
+    "viewAllProjects": "View All Projects",
+    "requestCustomSolution": "Request Custom Solution",
+    "callUs": "Call Us",
+    "emailUs": "Email Us", 
+    "visitUs": "Visit Us",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service",
+    "allRightsReserved": "All rights reserved"
+  },
+  "navigation": {
+    "about": "About AZM Fintech",
+    "sectors": "Target Sectors", 
+    "objectives": "Objectives",
+    "services": "Products & Services",
+    "projects": "Projects",
+    "references": "References",
+    "partners": "Partners",
+    "contact": "Contact Us"
+  },
+  "hero": {
+    "badge": "Digital Transformation Leaders",
+    "title": "Transforming Finance with",
+    "subtitle": "Innovative Technology",
+    "description": "Leading the future of fintech solutions in Saudi Arabia, powering digital transformation through cutting-edge technology and strategic partnerships.",
+    "cta1": "Request a Consultation",
+    "cta2": "View Our Solutions",
+    "stats": {
+      "years": "Years of Excellence",
+      "projects": "Successful Projects",
+      "partners": "Trusted Partners"
+    }
+  },
+  "about": {
+    "title": "About AZM Fintech",
+    "subtitle": "Pioneering future of financial technology in Saudi Arabia with innovative solutions that drive digital transformation.",
+    "description": "At <span class=\"font-bold text-primary\">AZM Fintech</span>, we aspire to be leading and trusted technology partner in delivering innovative fintech solutions and executive consultancy services. We are committed to contributing to a thriving economy and an ambitious nation by implementing high-impact projects that combine efficiency, flexibility, and excellence.",
+    "vision2030": "Our work aligns with goals of Saudi Arabia's Vision 2030, with a strong focus on advancing digital transformation in the financial sector. We are dedicated to empowering both public and private sector institutions through exceptional, tailored solutions that meet their evolving needs.",
+    "sadadLicense": "Proudly licensed under the SADAD payment system, we provide secure, reliable, and fully integrated digital payment services.",
+    "mission": {
+      "title": "Mission",
+      "description": "To be the leading technology partner in delivering innovative fintech solutions and executive consultancy services, contributing to Saudi Arabia's Vision 2030."
+    },
+    "vision": {
+      "title": "Vision", 
+      "description": "Empowering digital transformation in the financial sector through cutting-edge technology and strategic partnerships."
+    },
+    "values": {
+      "title": "Values",
+      "description": "Excellence, innovation, integrity, and customer-centric approach guide everything we do."
+    },
+    "stats": {
+      "sadadLicensed": "SADAD Licensed",
+      "certified": "Certified",
+      "digitalTransformation": "Digital Transformation",
+      "leader": "Leader",
+      "vision2030": "Vision 2030",
+      "aligned": "Aligned"
+    }
+  },
+  "sectors": {
+    "title": "Target Sectors",
+    "subtitle": "There is a need to create financial services linked to banks and other relevant parties to well respond to the needs of users and are ready to keep pace with future developments",
+    "business": {
+      "title": "Business Sector",
+      "description": "Empowering new business models with innovative financial solutions",
+      "points": [
+        "The presence of a new business sector has emerged that did not have pre-existing offering services by default and needs new ideas of products and services",
+        "Current business is changing in style due to changing consumer needs"
+      ]
+    },
+    "financial": {
+      "title": "Financial Services", 
+      "description": "Modernizing traditional banking for the digital age",
+      "points": [
+        "Current banking services in their traditional form are not sufficient to serve new business models and users",
+        "The presence of new types of business models in need of sophisticated and technologically advanced financial processes",
+        "Global banking models began to change to Open Banking"
+      ]
+    },
+    "endUser": {
+      "title": "End User",
+      "description": "Meeting the evolving expectations of modern consumers",
+      "points": [
+        "The end user is accustomed to unconventional methods and is open to change and development",
+        "Virtualization is becoming more widely used"
+      ]
+    },
+    "cta": {
+      "text": "Ready to transform your financial operations?",
+      "button": "Explore Our Solutions"
+    }
+  },
+  "services": {
+    "title": "Products & Services",
+    "subtitle": "Comprehensive fintech solutions designed to accelerate your digital transformation journey",
+    "edaat": {
+      "title": "Edaat",
+      "description": "Advanced SADAD billing and payment platform certified by Saudi Central Bank as a Payment Institution",
+      "features": ["SADAD Certified", "Secure Transactions", "Multi-channel Support"]
+    },
+    "digitalBanking": {
+      "title": "Digital Banking Solutions",
+      "description": "Innovative financial solutions and digital banking services for modern financial institutions",
+      "features": ["Mobile Banking", "API Integration", "Real-time Processing"]
+    },
+    "paymentInfrastructure": {
+      "title": "Payment Infrastructure", 
+      "description": "Seamless digital payment infrastructure and integration with leading payment gateways",
+      "features": ["Gateway Integration", "PCI Compliance", "Global Reach"]
+    },
+    "aiSolutions": {
+      "title": "AI-Powered Solutions",
+      "description": "AI-powered technologies for smart financial insights and automation",
+      "features": ["Machine Learning", "Predictive Analytics", "Automation"]
+    },
+    "digitalTransformation": {
+      "title": "Digital Transformation",
+      "description": "End-to-end digital transformation for financial institutions and service providers",
+      "features": ["Cloud Migration", "System Integration", "Process Optimization"]
+    },
+    "regulatoryCompliance": {
+      "title": "Regulatory Compliance",
+      "description": "Tailored tech solutions designed to meet specific financial and regulatory requirements",
+      "features": ["Compliance Management", "Risk Assessment", "Audit Trail"]
+    },
+    "customSolution": {
+      "title": "Need a Custom Solution?",
+      "description": "We specialize in creating tailored fintech solutions that meet your unique business requirements and regulatory compliance needs."
+    }
+  },
+  "projects": {
+    "title": "Our Projects",
+    "subtitle": "Successfully delivered cutting-edge fintech solutions that transform businesses and drive digital innovation",
+    "nafith": {
+      "title": "Nafith Platform",
+      "description": "Comprehensive financial platform for seamless banking operations",
+      "category": "Banking Platform"
+    },
+    "ejar": {
+      "title": "Ejar Billing and Payments",
+      "description": "Integrated billing system for real estate rental management",
+      "category": "Payment System"
+    },
+    "jood": {
+      "title": "Jood Eskan",
+      "description": "Housing solutions platform with integrated payment processing",
+      "category": "Housing Platform"
+    },
+    "rsd": {
+      "title": "RSD Connect",
+      "description": "Pharmaceutical track and trace system for regulatory compliance",
+      "category": "Healthcare Tech"
+    },
+    "waqfy": {
+      "title": "Waqfy Platform",
+      "description": "Digital platform for endowment and charitable fund management",
+      "category": "Charity Platform"
+    },
+    "contracts": {
+      "title": "Contracts Platform",
+      "description": "Smart contract management system for legal compliance",
+      "category": "Legal Tech"
+    },
+    "viewCaseStudy": "View Case Study",
+    "viewAll": "View All Projects"
+  },
+  "partners": {
+    "title": "Our References",
+    "subtitle": "Trusted by leading government entities, financial institutions, and enterprises across Saudi Arabia",
+    "trustedClients": "Trusted Clients",
+    "clientSatisfaction": "Client Satisfaction", 
+    "yearsExperience": "Years Experience",
+    "andManyMore": "And many more trusted partners",
+    "cta": {
+      "title": "Ready to Join Our Success Stories?",
+      "description": "Partner with us to transform your financial operations",
+      "button": "Become a Partner"
+    }
+  },
+  "contact": {
+    "badge": "Let's Transform Together",
+    "title": "Ready to Accelerate Your",
+    "subtitle": "Digital Transformation?",
+    "description": "Join hands with AZM Fintech to revolutionize your financial operations and lead the future of digital innovation in Saudi Arabia.",
+    "requestConsultation": "Request a Consultation",
+    "scheduleDemo": "Schedule a Demo",
+    "phone": "+966 50 123 4567",
+    "email": "info@azmfintech.sa",
+    "location": "Riyadh, Saudi Arabia",
+    "socialProof": "Join <span class=\"font-bold text-white\">500+</span> companies already transformed with our solutions"
+  },
+  "footer": {
+    "companyDescription": "Leading fintech solutions provider in Saudi Arabia, driving digital transformation through innovative technology and strategic partnerships.",
+    "quickLinks": "Quick Links",
+    "services": "Services",
+    "contactInfo": "Contact Info",
+    "certifiedBy": "Certified by:",
+    "sadadPaymentSystem": "SADAD Payment System",
+    "copyright": "© 2024 AZM Fintech. {{year}} All rights reserved. Aligned with Saudi Vision 2030.",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service",
+    "quickLinksList": [
+      { "label": "About AZM Fintech", "href": "#about" },
+      { "label": "Target Sectors", "href": "#sectors" },
+      { "label": "Products & Services", "href": "#services" },
+      { "label": "Projects", "href": "#projects" },
+      { "label": "References", "href": "#references" },
+      { "label": "Contact Us", "href": "#contact" }
+    ],
+    "servicesList": [
+      { "label": "Digital Banking Solutions", "href": "#" },
+      { "label": "Payment Infrastructure", "href": "#" },
+      { "label": "AI-Powered Solutions", "href": "#" },
+      { "label": "Digital Transformation", "href": "#" },
+      { "label": "Regulatory Compliance", "href": "#" },
+      { "label": "Custom Solutions", "href": "#" }
+    ]
+  },
+  "language": {
+    "arabic": "العربية",
+    "english": "English"
+  }
+}
